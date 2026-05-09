@@ -3,7 +3,7 @@ import { parseInstagramUrl } from '../services/instagram.js';
 
 const router = express.Router();
 
-router.post('/parse', (req, res) => {
+router.post('/', (req, res) => {
   try {
     const { url } = req.body;
     if (!url) {
